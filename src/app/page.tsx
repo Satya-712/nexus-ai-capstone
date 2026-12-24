@@ -4,6 +4,7 @@ import Link from "next/link";
 const navigation = [
   { label: "Dashboard", href: "/", icon: "◫", active: true },
   { label: "Applications", href: "/applications", icon: "▤" },
+  { label: "AI Resume Matcher", href: "/ai-matcher", icon: "✦" },
   { label: "Analytics", href: "/analytics", icon: "▥" },
   { label: "Settings", href: "/settings", icon: "⚙" },
 ];
